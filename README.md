@@ -2,7 +2,7 @@
 
 # Hi, I'm Harsh Shukla 👋
 
-**Software Development Engineer Intern Candidate (2028 Batch)**  
+**Software Developer @28**  
 BCA @ Hi-Tech Institute of Engineering & Technology (CCSU) • Ghaziabad, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-shukla-195785381)
